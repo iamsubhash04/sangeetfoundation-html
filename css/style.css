@@ -75,7 +75,11 @@ html {
         object-fit: cover;
       } */
 /* ---------------- */
-
+.fluid-pic {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
 
 body {
@@ -808,7 +812,7 @@ section {
     display: flex;
     flex-direction: column;
     width: 100%;
-    height:350px;
+    height:410px;
     margin: 0;
     overflow: hidden;
     box-sizing: border-box;
